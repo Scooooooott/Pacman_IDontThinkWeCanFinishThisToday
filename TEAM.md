@@ -1,18 +1,17 @@
 # Team Information
 
-**Course:** _[fill your course code and name]_
+**Course:** Autonomous Systems
 
-**Semester:** Semester 2, 2020
+**Semester:** Semester 2, 2025-2026
 
-**Instructor:** _[name of your instructor]_
+**Instructor:** Jorge Lobo
 
-**Team name:** _[replace this with team name in plan text]_
+**Team name:** IDontThinkWeCanFinishThisToday
 
 **Team members:**
 
-* Student 1's Student number - Full Name - Student email - Student Github id
-* Student 2's Student number - Full Name - Student email - Student Github id
-* Student 3's Student number - Full Name - Student email - Student Github id
+* Student 1's 269402 - Shicheng Zhao - shicheng.zhao01@estudiant.upf.edu - Scooooooott
+* Student 2's 269439 - Tong Xue - tong.xue01@estudiant.upf.edu - ax013
 
 Replace the lines above with the correct details of members. Delete or add lines as needed.
 
